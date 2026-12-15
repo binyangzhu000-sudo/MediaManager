@@ -118,7 +118,7 @@ export async function generateImage(
   const apiKey = getApiKey();
   if (!apiKey) {
     throw new Error(
-      "ATLASCLOUD_API_KEY is required. Get one at https://www.atlascloud.ai/console/api-keys",
+      "ATLASCLOUD_API_KEY is required. Get one at https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=MediaManager",
     );
   }
   if (args.referenceImages.length > 0) {
